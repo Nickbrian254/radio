@@ -4,6 +4,7 @@ class MyRadio {
   final String url;
   final String image;
   final String color;
+  final String category;
 
   MyRadio({
     required this.name,
@@ -11,5 +12,6 @@ class MyRadio {
     required this.url,
     required this.image,
     required this.color,
+    required this.category,
   });
 }
